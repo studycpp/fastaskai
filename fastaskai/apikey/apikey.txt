@@ -1,0 +1,170 @@
+<<<<<<< HEAD
+{
+  "version_code":108,
+  "version_filename":"fastaskai_v1.08.apk",
+  "version_info":"v1.08\n1.根据通常法则，对API密钥加密防止泄露\n2.检查升级后，支持各类AI大模型选择",
+  "download_url":"https://gitee.com/studycpp/fastaskai/raw/master/fastaskai.apk",
+  
+  "ai_engine2": {
+    "ai_stt": [
+                    {
+                        "aihost": "https://iat.cn-huabei-1.xf-yun.com/v1",
+                            "aimodel": "slm",
+                            "appid": "767c2829",
+                            "apikey": "tVe78NSEZ5PNI8bMMDE1awxsqvFDZaAcq7ceVuM1xCTFwkF7JDconaZswMdpoi0X",
+		"apikey_real": "96e478611d354f7d13e6690cea60f92a",
+                            "apisecret": "RHKVckRVMfKQ1SpDivS3189qjT3oX4GmbEAzY+Uho47frog4iH6LYk5TOOc05qE6",
+                            "apisecret_real": "YzE1YmIzN2M1NGUzNDk4OTRiNGNlYzNi",
+                            "ainame": "iat_slm"
+                    }
+            ],
+    "ai_chat":[
+                    {
+                        "aihost":"https://spark-api-open.xf-yun.com/v1/chat/completions",
+                        "aimodel":"general",
+                        "appid":"null",
+                        "apikey":"cyL2tAydM3gL7ApYwpAEY6m2uF6FJrKjcRvivVizHFLiScaDDK1MRHTNjB0kAHe9",
+	          "apikey_real": "omXIzmTtMARvyCmikgFf:EGMNACLovWSGrZTutaqV",
+                        "apisecret":"null" ,
+                        "ainame":"sparklite" 
+                    },
+
+                    {
+                        "aihost":"https://api.atomecho.cn/v1/chat/completions",
+                        "aimodel":"Atom-7B-Chat",
+                        "appid":"null",
+                        "apikey":"pG449SskPAOX4pmvcjLqCSW+50xiipH7dC0BbRn0MmzYRguOjHBhFEVvqeIrKOi5",
+	          "apikey_real": "sk-73b49ae77d189c9c1e15a7d5552bbe0f",
+                        "apisecret":"null",
+                        "ainame":"Atom-7B-Chat" 
+                    }，
+
+                    {
+                        "aihost":"https://api.siliconflow.cn/v1/chat/completions",
+                        "aimodel":"deepseek-ai/DeepSeek-V2-Chat",
+                        "appid":"null",
+                        "apikey":"MCKdepSGcNwRLCbZUK6tpiMKw2LS6IECsZw6fG2o58I/xmWnYB+dN64qTkX+yoGoDBnAHrPSL6YhmsvRg1HHjg==",
+	          "apikey_real": "sk-nzbhnctpqkrvqzyietjejomkhytejbdlrnsjwofejhbpuvvf",
+                        "apisecret":"null",
+                        "ainame":"DeepSeek-V2-Chat" 
+                    }
+            ]
+        },
+
+  "ai_engine":[
+                    {
+                        "aihost": "https://iat.cn-huabei-1.xf-yun.com/v1",
+                            "aimodel": "slm",
+                            "appid": "767c2829",
+                            "apikey": "tVe78NSEZ5PNI8bMMDE1awxsqvFDZaAcq7ceVuM1xCTFwkF7JDconaZswMdpoi0X",
+                            "apisecret": "RHKVckRVMfKQ1SpDivS3189qjT3oX4GmbEAzY+Uho47frog4iH6LYk5TOOc05qE6",
+                            "ainame": "iat_slm"
+                    },
+                    
+                    {
+                        "aihost":"https://spark-api-open.xf-yun.com/v1/chat/completions",
+                        "aimodel":"general",
+                        "appid":"null",
+                        "apikey":"cyL2tAydM3gL7ApYwpAEY6m2uF6FJrKjcRvivVizHFKPiF+drkocdtCSLz3n8nlA",
+                        "apisecret":"null" ,
+                        "ainame":"sparklite" 
+                    },
+
+                    {
+                        "aihost":"https://api.atomecho.cn/v1/chat/completions",
+                        "aimodel":"Atom-7B-Chat",
+                        "appid":"null",
+                        "apikey":"pG449SskPAOX4pmvcjLqCSW+50xiipH7dC0BbRn0MmzYRguOjHBhFEVvqeIrKOi5",
+                        "apisecret":"null",
+                        "ainame":"Atom-7B-Chat" 
+                    }
+
+            ]
+}
+
+=======
+{
+  "version_code":108,
+  "version_filename":"fastaskai_v1.08.apk",
+  "version_info":"v1.08\n1.根据通常法则，对API密钥加密防止泄露\n2.检查升级后，支持各类AI大模型选择",
+  "download_url":"https://gitee.com/studycpp/fastaskai/raw/master/fastaskai.apk",
+  
+  "ai_engine2": {
+    "ai_stt": [
+                    {
+                        "aihost": "https://iat.cn-huabei-1.xf-yun.com/v1",
+                            "aimodel": "slm",
+                            "appid": "767c2829",
+                            "apikey": "tVe78NSEZ5PNI8bMMDE1awxsqvFDZaAcq7ceVuM1xCTFwkF7JDconaZswMdpoi0X",
+		"apikey_real": "96e478611d354f7d13e6690cea60f92a",
+                            "apisecret": "RHKVckRVMfKQ1SpDivS3189qjT3oX4GmbEAzY+Uho47frog4iH6LYk5TOOc05qE6",
+                            "apisecret_real": "YzE1YmIzN2M1NGUzNDk4OTRiNGNlYzNi",
+                            "ainame": "iat_slm"
+                    }
+            ],
+    "ai_chat":[
+                    {
+                        "aihost":"https://spark-api-open.xf-yun.com/v1/chat/completions",
+                        "aimodel":"general",
+                        "appid":"null",
+                        "apikey":"cyL2tAydM3gL7ApYwpAEY6m2uF6FJrKjcRvivVizHFLiScaDDK1MRHTNjB0kAHe9",
+	          "apikey_real": "omXIzmTtMARvyCmikgFf:EGMNACLovWSGrZTutaqV",
+                        "apisecret":"null" ,
+                        "ainame":"sparklite" 
+                    },
+
+                    {
+                        "aihost":"https://api.atomecho.cn/v1/chat/completions",
+                        "aimodel":"Atom-7B-Chat",
+                        "appid":"null",
+                        "apikey":"pG449SskPAOX4pmvcjLqCSW+50xiipH7dC0BbRn0MmzYRguOjHBhFEVvqeIrKOi5",
+	          "apikey_real": "sk-73b49ae77d189c9c1e15a7d5552bbe0f",
+                        "apisecret":"null",
+                        "ainame":"Atom-7B-Chat" 
+                    }，
+
+                    {
+                        "aihost":"https://api.siliconflow.cn/v1/chat/completions",
+                        "aimodel":"deepseek-ai/DeepSeek-V2-Chat",
+                        "appid":"null",
+                        "apikey":"MCKdepSGcNwRLCbZUK6tpiMKw2LS6IECsZw6fG2o58I/xmWnYB+dN64qTkX+yoGoDBnAHrPSL6YhmsvRg1HHjg==",
+	          "apikey_real": "sk-nzbhnctpqkrvqzyietjejomkhytejbdlrnsjwofejhbpuvvf",
+                        "apisecret":"null",
+                        "ainame":"DeepSeek-V2-Chat" 
+                    }
+            ]
+        },
+
+  "ai_engine":[
+                    {
+                        "aihost": "https://iat.cn-huabei-1.xf-yun.com/v1",
+                            "aimodel": "slm",
+                            "appid": "767c2829",
+                            "apikey": "tVe78NSEZ5PNI8bMMDE1awxsqvFDZaAcq7ceVuM1xCTFwkF7JDconaZswMdpoi0X",
+                            "apisecret": "RHKVckRVMfKQ1SpDivS3189qjT3oX4GmbEAzY+Uho47frog4iH6LYk5TOOc05qE6",
+                            "ainame": "iat_slm"
+                    },
+                    
+                    {
+                        "aihost":"https://spark-api-open.xf-yun.com/v1/chat/completions",
+                        "aimodel":"general",
+                        "appid":"null",
+                        "apikey":"cyL2tAydM3gL7ApYwpAEY6m2uF6FJrKjcRvivVizHFKPiF+drkocdtCSLz3n8nlA",
+                        "apisecret":"null" ,
+                        "ainame":"sparklite" 
+                    },
+
+                    {
+                        "aihost":"https://api.atomecho.cn/v1/chat/completions",
+                        "aimodel":"Atom-7B-Chat",
+                        "appid":"null",
+                        "apikey":"pG449SskPAOX4pmvcjLqCSW+50xiipH7dC0BbRn0MmzYRguOjHBhFEVvqeIrKOi5",
+                        "apisecret":"null",
+                        "ainame":"Atom-7B-Chat" 
+                    }
+
+            ]
+}
+
+>>>>>>> 3494d748c21778d2ddcf82e1ef06550410141df5
+http://tool.chacuo.net/cryptaes
