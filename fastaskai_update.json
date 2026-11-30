@@ -1,8 +1,10 @@
 {
   "version_code":116,
   "version_filename":"fastaskai_v1.16.apk",
+  "version_info1":"app必须升级到v1.08以上才能连接AI.\nv1.16\n1.细节优化",
+  "download_url1":"https://gitee.com/studycpp/fastaskai/releases/download/v1.16/fastaskai_v1.16.apk",
   "version_info":"The app must be upgraded to v1.08 or above to connect to AI \nv1.16\n1. Detail optimization",
-  "download_url":"https://raw.githubusercontent.com/studycpp/fastaskai/main/fastaskai.apk",
+  "download_url":"https://github.com/studycpp/fastaskai/releases/download/v1.16/fastaskai_v1.16.apk",
   
   "ai_engine2": {
     "ai_stt": [
